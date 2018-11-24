@@ -1,5 +1,5 @@
 # Solr cores in QTM
-There are a total of 9 solr cores in QTM. Data used to make these cores is provided here QTM/solr/core_data
+There are a total of 9 solr cores in QTM. Data used to make these cores is provided here: [QTM/solr/core_data](https://github.com/PBR/QTM/tree/data_potato/solr/core_data)
 
 1. Trait Descriptors:
  Created Using the following ontologies
